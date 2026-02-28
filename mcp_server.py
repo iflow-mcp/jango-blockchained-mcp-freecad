@@ -191,7 +191,7 @@ def run_fastmcp_server(config: Dict[str, Any]):
             return f"❌ Error: {str(e)}"
 
     logger.info("Starting FastMCP server...")
-    mcp.run()
+    mcp.run(transport="stdio")
 
 
 async def run_standard_server(config: Dict[str, Any]):
